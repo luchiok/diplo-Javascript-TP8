@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+
+<head><meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tp-regusuarios</title>
+</head>
+
+<body>
+  <h2>Formulario de registro de alumnos en finales</h2>
+
+  <form id="alumnos-form">
+
+    <p><label for="nombre">Nombre:</label><input type="text" name="nombre" id="nombre"></p>
+    <p><label for="apellido">Apellido:</label><input type="text" name="apellido" id="apellido"></p>
+    <p><label for="email">E-Mail:</label><input type="email" name="email" id="email"></p>
+
+    <p><label for="materia"> Materia:</label>
+    <select name="materia" id="materia">
+    <option value="">Seleccione una materia</option>
+    <option value="Matematica">Matemática</option>
+    <option value="Algebra">Álgebra</option>
+    <option value="Programacion">Programación</option>
+    <option value="Ingles">Inglés</option>
+    </select>
+    </p>
+    
+    <button type="submit" class="enviar-btn">Enviar Datos</button>
+    <button type="reset" class="limpiar-btn">Limpiar datos</button>
+  </form>
+
+  <h5>Estado de registro: </h5><h5 id="msjaviso"></h5>
+
+  <h3>Alumnos registrados:</h3>
+  <ul id="lista-alumnos"></ul>
+
+
+  <div id="app"></div>
+
+  <script type="module" src="/src/main.ts"></script>
+
+</body>
+
+</html>
